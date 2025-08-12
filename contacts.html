@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contacts</title>
+  <style>
+    .contacts {
+      display: grid;
+      grid-template-columns: repeat(3, 260px);
+      gap: 20px;
+      justify-items: center;
+    }
+    .grid {
+      width: 220px;
+      padding: 15px;
+      background-color: white;
+      border: solid lightgrey;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .card {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+    }
+    .brown {background-color: brown;}
+    .green {background-color: green;}
+    .orange {background-color: orange;}
+    .pink {background-color: pink;}
+    .purple {background-color: purple;}
+    .aqua {background-color: aqua;}
+    .red {background-color: red;}
+    .blue {background-color: blue;}
+    .violet {background-color: violet;}
+	
+    .add-btn {
+      margin-bottom: 20px;
+      padding: 10px 15px;
+      font-size: 14px;
+      background-color: lightgrey;
+      color: black;
+      border: grey;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .add-btn:hover {
+      background-color: darkcyan;
+    }
+  </style>
+</head>
+<body>
+  <h2>Contacts</h2>
+  <button class="add-btn" id="addBtn">Add New</button>
+  <div class="contacts" id="contactsContainer"></div>
+
+  <script src="contacts.js"></script>
+</body>
+</html>
